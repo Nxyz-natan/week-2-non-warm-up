@@ -14,15 +14,15 @@ A command line Pokedex built with Python, argparse, and [PokeAPI](https://pokeap
 ## Examples
 
 ```bash
- Look up a Pokemon
+/Look up a Pokemon/
 pokedex search pikachu
 
-Show height and weight in imperial units
+/Show height and weight in imperial units/
 pokedex search pikachu --imperial
 
-Compare base stats of two Pokemon
+/Compare base stats of two Pokemon/
 pokedex compare charmander squirtle
 
-Look up an ability's effect
+/Look up an ability's effect/
 pokedex ability blaze
 ```
